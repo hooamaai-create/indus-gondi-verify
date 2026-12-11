@@ -1,0 +1,329 @@
+unit_id,entry_id,sign,value,meaning,primary_type,secondary_types,pic_link,n_values,n_meanings,note
+1,C001,97,Ta/Na,Of (genitive),GRAM,,N,2,1,
+2,C001,98,Undi,one,NUM,,Y,1,1,one stroke = one
+3,C001,99,Tor/Nor,of (genitive),GRAM,,N,2,1,
+4,C001,100,Iru/Rand,two,NUM,,Y,2,1,
+5,C001,89,Mund,Three,NUM,,Y,1,1,
+6,C001,90,Mundomaan,name,NAME,,N,1,1,meaning is only 'name'
+7,C001,101,Rand,Two,NUM,,Y,1,1,
+8,C001,102,Mund,three,NUM,,Y,1,1,
+9,C001,103,Moor,ancient/past,ABST,,N,1,2,
+10,C001,104,Naal.,four,NUM,,Y,1,1,
+11,C001,105,Naal,good,ABST,,N,1,1,four strokes read as 'good' not 'four'
+12,C002,106,Sanyu/Sai,Five/Jury,NUM,TITLE,Y,2,2,jury coded as role/body
+13,C002,107,Sanyu,five,NUM,,Y,1,1,
+14,C002,108,Saar,six/gist,NUM,ABST,Y,1,2,
+15,C002,109,Saar,six,NUM,,Y,1,1,
+16,C002,110,Yer,seven/water,NUM,PIC,Y,1,2,water (2nd) not depicted
+17,C003,86,Kola/Kolal/Danda/Dandal,Son/Controller,TITLE,TITLE,N,4,2,son (kin role)/controller on a single stroke
+18,C003,87,Iru/Ir,Two/site,NUM,PLACE,Y,2,2,
+19,C003,88,Irkarek,Place (shrine/site) worshipper,TITLE,PLACE,N,1,1,worshipper of a site
+20,C004,82,Moor,Dove: Muravi clan,PIC,CLAN,Y,1,2,bird drawn; species (dove) not determinable
+21,C004,83,Kadal,Bee: Kadal clan,PIC,CLAN,Y,1,2,winged insect drawn
+22,C004,84,Pinda/pindal,Hunting/hunter,ABST,TITLE,N,2,2,"drawing is a leg/haunch shape, not hunting"
+23,C004,85,Irupindal,very good hunter,TITLE,,N,1,1,
+24,C005,76,Kor,"Hen: Curve/Kor clan, Totemic sign/symbol",PIC,CLAN;ABST,Y,1,3,hen-like bird; 'Curve' read as clan name Kurve
+25,C005,77,Kor (variant signs),"Hen: Curve/Kor clan, Totemic sign/symbol",PIC,CLAN;ABST,U,1,3,upright hatched body; not clearly a bird
+26,C006,78,Mall (these are variant pictographs),Peacock: Maldham clan (totem),PIC,CLAN,U,1,2,hatched crested creature; peacock not evident
+27,C006,79,Mall (these are variant pictographs),Peacock: Maldham clan (totem),PIC,CLAN,U,1,2,hatched crested creature; peacock not evident
+28,C006,80,Mall (these are variant pictographs),Peacock: Maldham clan (totem),PIC,CLAN,U,1,2,creature with spread limbs; peacock not evident
+29,C007,162,Oma/oman/omal/nel (Basic sign),"Stalk of grain (wheat/barley), name of month in Gondi, field/crop site",PIC,ABST;PLACE,Y,4,3,three-pronged stalk plausible as grain ear
+30,C007,2,Irdandiyal,Very important person,TITLE,,N,1,1,
+31,C008,72,Serapoy,Senior chief/name of person,TITLE,NAME,N,1,2,
+32,C008,73,Serapoykarek,Senior chief follower,TITLE,,N,1,1,
+33,C008,74,Naalpoy (one of chief preceptors),Good/important chief,TITLE,,N,1,2,
+34,C008,75,Talapoyad/Talapoy (as per context in the text),Top chief,TITLE,,N,2,1,
+35,C009,50,Nay/Nai,Dog: Sign of Netam/Naitam clan/totem of Netam pari of the Koya (Koitoor) society,PIC,CLAN,Y,2,2,four-legged animal; dog plausible
+36,C010,66,Talapoykarek,Top chief follower/worshipper,TITLE,,N,1,1,
+37,C010,67,Murapoy,Prime chief,TITLE,,N,1,1,
+38,C010,68,Murapoykarek,Prime chief follower,TITLE,,N,1,1,
+39,C011,225,Pari/Padi,"Clan/Sept, gotra, division",CLAN,ABST,N,2,3,division coded ABST
+40,C012,70,Muthawapoyta,Chief preceptor’s,TITLE,GRAM,N,1,1,genitive of a title
+41,C013,59,Muthawapoy,Chief preceptor,TITLE,,N,1,1,
+42,C013,60,Muthawapoykarek,Follower/worshipper of the chief preceptor,TITLE,,N,1,1,
+43,C014,314,Munpari,Three sagapari/gotraj,CLAN,NUM,N,1,1,arc count (3) matches 'three'
+44,C014,315,Yerpari,Seven sagagotraj,CLAN,NUM,N,1,1,arc count (7) matches 'seven'
+45,C014,316,Hatumshivaar,Market shelter/place,PLACE,,U,1,2,arch could depict a shelter
+46,C014,317,Saishiwar,Good (jury) shelter,PLACE,ABST,U,1,1,arch could depict a shelter
+47,C014,318,Paakaltalashiwar,Higher shed (shelter) of distribution/stay,PLACE,ABST,U,1,1,arch could depict a shelter
+48,C014,319,Gand,Gan/Group,CLAN,,N,1,2,group/gana coded as clan-group
+49,C015,320,Gond,Gond community,CLAN,,N,1,1,
+50,C015,321,Kawadi,Weight loops,PIC,,U,1,1,loops could be carrying-pole loads
+51,C015,322,Tagadi,Weight balance,PIC,,U,2,1,not clearly a balance
+52,C015,323,Aali/Aari,Chief/King,TITLE,,N,2,2,
+53,C015,324,Sukka/Sukkom,Star/Happiness/Name of clan.,PIC,ABST;CLAN,N,2,3,crossed loops do not depict a star
+54,C016,25,Dandal/Dandiyal,Respected person,TITLE,,N,2,1,
+55,C016,26,Dandiyalkarek,Respected person’s follower,TITLE,,N,1,1,
+56,C016,27,Bilaal (bil means to sell in Gondi),Trader/Market chief,TITLE,,N,1,2,man with bow read as trader
+57,C017,28,Bilambaal,Bimalpen /Water deity (of Gonds),NAME,,N,1,1,deity name
+58,C017,29,Irbilambaal,Irbimalpen (name of person),NAME,,N,1,1,
+59,C017,30,Kotiyal/Narkotal,Kot-chief/ Village chief,TITLE,,N,2,2,
+60,C018,18,Aal (person with Rt. hand raised),Professional/Worker/Person,TITLE,PIC,N,1,3,3rd gloss 'person' is what a stick man depicts
+61,C018,19,Keeral,Ensign-bearer/Scribe,TITLE,,N,1,2,
+62,C018,20,Keeral (variant signs),Scribe/writer’s,TITLE,GRAM,N,1,2,
+63,C019,15,Kavadiyalaand,It is guardian/ patron/ administrator,TITLE,GRAM,N,1,3,'it is' + role
+64,C019,16,Tuggoyaal,Weight bearers/carriers,TITLE,,U,1,2,two men with load between; 'carriers' close to drawn action
+65,C020,31,Polliyal/Dongyal,Villager/Boatperson,TITLE,,N,2,2,
+66,C020,32,Aalal,Potter/Measurer/Counting person,TITLE,,N,1,3,
+67,C020,33,Aalapotuyal/Aaladongyal,Esteemed person/Name of influential person,TITLE,NAME,N,2,2,
+68,C021,21,Nelal,Farmer/Field owner,TITLE,,N,1,2,
+69,C021,22,Kisal/Kiral,Fire person/Fire-extinguisher/Ensign bearer,TITLE,,N,2,3,
+70,C021,23,Kahatikolal,Ledger manager/Accountant,TITLE,,N,1,2,
+71,C022,367,Paratiyar/Parataraal,Cotton owner/Lump of cotton,TITLE,PIC,N,2,2,lump of cotton (2nd) possibly drawn
+72,C022,368,Nularal,Lump of cotton/silk threads,PIC,,U,1,2,loops on stems as cotton/threads
+73,C022,369,Nularal (variant signs),Large heap of threads,PIC,,U,1,1,
+74,C024,12,Kavadiyal (Independent compound sign),Guardian/ Officer/ Administrator/ Weight bearer (carrier),TITLE,,N,1,4,4th gloss 'weight bearer' matches yoke drawing
+75,C025,11,Aal + Kepa/Kopa on shoulder =Kepal/Kopal,Caretaker/ Herder/ Rearer (of cattle/ livestock),TITLE,,N,2,3,man with shoulder load; herder not depicted
+76,C026,14,Kavadiyalor/ Kavadiyalar,Patron/ Authority/ Adhipati,TITLE,,N,2,3,
+77,C027,220,Koyal+karek= Koyalkarek,Koyavanshi follower/worshipper,TITLE,CLAN,N,1,1,follower of Koya lineage
+78,C027,221,Koya+kola= Koyakola,Koya chief/controller,TITLE,CLAN,N,1,1,
+79,C027,222,Koya+na= Koyana,Koya’s,CLAN,GRAM,N,1,1,
+80,C028,303,Iromaan,Dark night,ABST,,N,1,1,
+81,C028,304,Bil,Bow with string,PIC,,Y,1,1,D shape = strung bow
+82,C028,305,Saibil,Nice bow/Name,PIC,NAME,Y,1,2,
+83,C028,306,Saibilsatar,Saibil controller,TITLE,NAME,N,1,1,
+84,C028,307,Bilamb,Bow-arrow/Aimer,PIC,TITLE,Y,1,2,bow crossed by arrow
+85,C029,4,Kuchoyal /Kuchoawaal,Mother’s Sister (Mausi Maa),TITLE,,N,2,1,
+86,C030,5,Ayaal / Awaal,"Birth giver mother, Mother",TITLE,,N,2,2,
+87,C031,418,Kawadi+aal+or+aana+keera =Kawadiyaloranakeera (Dependent compound sign made of five basic signs),Ensign/Symbol of patron authority,ABST,TITLE,N,1,1,ensign of authority; value is a five-part compound
+88,C033,34,Nurniyaal,Grinder/Crusher,TITLE,,N,1,2,grinder read as person (-yaal); could be tool
+89,C033,35,Kovaal,Metal worker/measurer,TITLE,,N,1,2,
+90,C033,36,Koyaal,Koya individual /Cutter (person),CLAN,TITLE,N,1,2,
+91,C033,37,Komaal,Ivory professional/ Komvanshi (a member),TITLE,CLAN,N,1,2,
+92,C034,44,Aalal/Kummal,Measurer/Potter,TITLE,,N,2,2,
+93,C034,45,Aalamurkotaal,Record/Account keeper/maintainer,TITLE,,N,1,1,
+94,C034,46,Aalakolamurkotaal,Chief of record/ account (chief accountant),TITLE,,N,1,1,
+95,C035,403,Aru/Akka,Number eight (8)/Mother,NUM,TITLE,N,2,2,"two ovals, not eight marks"
+96,C035,404,Akkarek,Mother power worshipper,TITLE,,N,1,1,
+97,C035,405,Kisakka,Fire deity /Mother,NAME,TITLE,N,1,2,fire deity
+98,C035,406,Padundi,Number eleven (11),NUM,,N,1,1,
+99,C035,407,Murakka,Primordial power mother,NAME,,N,1,1,primordial mother deity
+100,C036,411,Mengamalgu,Precious/High importance,ABST,,N,1,2,
+101,C036,412,Malguhatum,Pearl market,PLACE,,N,1,1,pearl market
+102,C036,413,Malgukola/malgukolal,Pearl-controller/ /administrator,TITLE,,N,1,2,
+103,C037,414,Malgu (beads with knitting thread),Wealth/Purity/Imortance,ABST,,N,1,3,value says beads drawn; meaning abstract
+104,C037,415,Malgu (joined beads),Elegance/Wisdom,ABST,,N,1,2,
+105,C037,416,Malgu irkolal,Wealth/Pearl account management controller/chief,ABST,TITLE,N,1,2,
+106,C037,417,"Malgu, (These are variant signs of pearl beads/gems)",Important,ABST,,N,1,1,
+107,C038,17,Amb+Aari+Aal=Ambariyal / Ambaraal (This is independent compound sign),"Mother deity/ Owner/ Name, (as per context in the text)",NAME,TITLE,N,2,3,mother deity
+108,C039,391,Gondola,"Community, Indicating centralized way, Central place",CLAN,PLACE,N,1,3,community; spoked wheel
+109,C040,393,Gondolator sivaar (This is dependent compound sign),Shelter/Shed of the community,PLACE,,U,1,1,arch could depict a shed
+110,C042,MD 1931-93,Moor,"Dove, Muravi clan",PIC,CLAN,Y,1,2,bird in circle
+111,C042,MD1931-83,Ghubra,"Owl, Name of sept, Inactive person",PIC,CLAN;ABST,U,1,3,hatched figure; owl unclear
+112,C042,MD 1937-527,Nay,"Dog, name of Netam clan",PIC,CLAN,Y,1,2,four-legged animal
+113,C042,k 1965-,Meen,"Fish, Meen gand/gan, to shine",PIC,CLAN;ABST,Y,1,3,fish drawn
+114,C042,MD 1931-370,Ira,"Prawn, to collect, deposit",PIC,ABST,U,1,3,X-shaped figure; prawn unclear
+115,C042,MD 1931-276,Kitkur/Ilam,"Worm, Ilam clan",PIC,CLAN,U,2,2,twisted stroke; worm unclear
+116,C042,MD 1931-182,Kitkur/Ilam,Worm: Ilam clan,PIC,CLAN,U,2,2,twisted stroke; worm unclear
+117,C042,MD 1937-422,Kadal/Vici,"Bee, Kadal clan/gotra",PIC,CLAN,Y,2,2,winged insect drawn
+118,C043,168,Mada/Mara,Tree: Clan/totemic sign of Madavi padi (Maravi dynasty),PIC,CLAN,Y,2,2,branch/tree drawn
+119,C044,149,Paakal,"Distribution, Division, Staying/Lodging place, Space, Cave (as per context of Indus texts)",ABST,PLACE,N,1,5,
+120,C045,352,Neland,It is grain/grain pot,PIC,GRAM,U,1,2,'it is grain'; pot with branch
+121,C045,353,Katiyalarand,It is wooden fuel/ pot,PIC,GRAM,U,1,2,'it is wooden fuel/pot'
+122,C045,354,Nurukatiyalar,Wooden fuel crusher,TITLE,,N,1,1,crusher read as person (-al); could be tool
+123,C046,355,Gondolanelaral,Grain heaps of the community,PIC,CLAN,U,1,1,grain heaps of community; pot drawn
+124,C046,356,Kopra nelaral,Lump of cloth & grain,PIC,,U,2,1,
+125,C046,357,Matayanelaral,Matayanelaral (name),NAME,,N,1,1,
+126,C047,358,Katiyalaral,A lot of wooden fuel,PIC,,U,1,1,
+127,C047,359,Seerkanakatiyal,Heaps of wooden fuel of the south,PIC,PLACE,U,1,1,of the south
+128,C048,373,Pottu (Patu)/Donga (Paatta),Sun/Boat,PIC,PIC,U,2,2,plain oval as sun/boat
+129,C048,374,Polli/Pottu,Village/Sun,PLACE,PIC,N,2,2,small oval read as village
+130,C048,375,Pottuta/Dongata,Sun’s/Boat’s,PIC,GRAM,U,2,2,sun's/boat's
+131,C049,390,Nelpatukarek,Evening worshipper,TITLE,,N,1,1,evening worshipper
+132,C049,391,Gondola,Community/group,CLAN,,N,1,2,
+133,C049,392,Gondolairkarek,Community shrine worshipper,TITLE,PLACE,N,1,1,
+134,C050,394,Potuaand/Pottana,It is sun (fire) /to burn,PIC,GRAM;ABST,U,2,2,'it is sun (fire)/to burn'
+135,C050,395,Sivarkana kolti,Shelter’s mashal/torchlight,PIC,PLACE,U,2,1,torch of shelter
+136,C050,396,Pollita (Pollireng) /Kolti,Of small village/ Flaming torch (Mashal),PLACE,GRAM;PIC,N,3,2,of small village / flaming torch
+137,C051,397,Gatta/Gotha/Kodka,Site between two poles,PLACE,,U,3,1,site between poles; one staff drawn
+138,C051,398,Gattanul/Gattalur,Name of place,PLACE,,N,2,1,
+139,C051,399,Saikotreng/Saikotnor/Kolti,Saikot’s (settlement name) /Flaming torch,PLACE,PIC,N,3,2,
+140,C052,123,Kalta,Clan’s (dynasty’s/life’s),CLAN,GRAM;ABST,N,1,3,
+141,C052,124,Ambata/Ambana,Mother’s,TITLE,GRAM,N,2,1,mother's
+142,C052,125,Ora,Of,GRAM,,N,1,1,
+143,C052,126,Mendol,Body,PIC,,U,1,1,inverted Y as body
+144,C053,127,Satar,Controller,TITLE,,N,1,1,
+145,C053,128,Satar/Satari,Custodian,TITLE,,N,2,1,
+146,C053,129,Koy,To cut,ABST,,N,1,1,
+147,C053,130,Khuti,To deposit/collection,ABST,,N,1,2,
+148,C054,137,Vadi/Mataya,Wind/Cyclone,ABST,,N,2,2,X as wind/cyclone
+149,C054,138,Talamataya,Big cyclone,ABST,,N,1,1,
+150,C054,139,Mengavadi/Mengamataya,Name of village/settlement,PLACE,,N,2,1,
+151,C054,140,Arumatayal,Arumatayal (name),NAME,,N,1,1,
+152,C055,134,Tala,Top/Zenith,ABST,,N,1,2,
+153,C055,135,Kopra,Cloth,PIC,,U,1,1,nested chevrons as cloth
+154,C055,136,Kopra,Finished clothing,PIC,,U,1,1,
+155,C056,148,"Symbol of Gondi Firfiti, Nature-Cycle","Indus cycle, Ritual symbol Auspicious symbol",ABST,,U,0,3,no sound value given; swastika = 'auspicious symbol' arguably the drawn thing
+156,C056,149,Paakal,"Distribution, Staying/Stoppage place/point",ABST,PLACE,N,1,3,
+157,C056,150,Sukka/Sukkom,"Star, Clan symbol, Blithe, Happiness",PIC,CLAN;ABST,N,2,4,crossed loops do not depict a star
+158,C057,151,Sukkummoori,Name/ Name of place,NAME,PLACE,N,1,2,
+159,C057,152,Sukkomal,Name of site/place,PLACE,,N,1,1,
+160,C058,171,Sireng/Sirandi/Sidhi,South/Downward,PLACE,ABST,N,3,2,direction as place
+161,C058,172,Irsireng/Sirkana,Of the south,PLACE,GRAM,N,2,1,
+162,C058,173,Sirkana,Of the south,PLACE,GRAM,N,1,1,
+163,C058,174,Sireng/Sirandi,South,PLACE,,N,2,1,
+164,C059,175,Velchiyal/Nee,Weaver/Oil/Oil lamp,TITLE,PIC,N,2,3,oil lamp (3rd) possibly drawn
+165,C059,176,Kana/Keera,Of/Ensign,GRAM,PIC,N,2,2,
+166,C059,177,Kahtikola,Measuring stick,PIC,,U,1,1,stroke with crossbars as measuring stick
+167,C059,178,Korikeera,Plough/Farmer,PIC,TITLE,U,1,2,A-shape as plough
+168,C060,191,Kova/Ghada,Name of Kova clan/Earthen pot,CLAN,PIC,N,2,2,earthen pot (2nd)
+169,C060,192,Guder,Lump of cloth,PIC,,U,1,1,
+170,C060,193,Kopra Guder,Lump of finished clothing,PIC,,U,2,1,
+171,C061,194,Kaalvay,Water drainage/Canal,PIC,,U,1,2,canal
+172,C061,195,Sivarkolwa/Ronkolwa,Water drainage of house/shelter,PIC,,U,2,1,
+173,C061,196,Mengaronkolwa,Water drainage of palace,PIC,,U,1,1,
+174,C062,197,Ronbhira/Maada,House,PIC,,U,2,1,Pi frame as house
+175,C062,198,Madaron,Big house (baada),PIC,,U,1,1,
+176,C062,199,Nelron,Grain house/ store,PIC,,U,1,2,
+177,C062,200,Kisron/Kolti Mada,Torch house (Torch light on house) /Tower light,PIC,,U,2,2,
+178,C063,201,Wakkel,"Gate, Gate of house/building",PIC,,U,1,2,box with inner doorway; gate plausible
+179,C063,202,Maada,House,PIC,,U,1,1,
+180,C063,203,Mengamaada,Splendid Palace,PIC,,U,1,1,
+181,C064,206,Mengatugga/Mengatu-ggal,Big heap of grain / Town name,PIC,PLACE,U,2,2,striped triangle as grain heap
+182,C064,207,Mengatuggakarek,Worshipper of grain heap,TITLE,,N,1,1,
+183,C064,208,Irmengatugga,Huge grain heap,PIC,,U,1,1,
+184,C065,209,Tugga/Tukka,Ensign of grain heap/ weight,PIC,PIC,U,2,2,ensign of grain heap/weight
+185,C065,210,Tugga,Sign of grain heap,PIC,,U,1,1,
+186,C066,214,Gondaru/Mridang,Drum/Dhol,PIC,,U,2,2,bow-tie as hourglass drum plausible
+187,C066,215,Murgondaru (of Gonds),Big drum,PIC,,U,1,1,
+188,C067,216,Koya,Koya race/To cut,CLAN,ABST,N,1,2,
+189,C067,217,Koyalk,Koyas (plural),CLAN,GRAM,N,1,1,plural
+190,C067,218,Aalakoyalk,Measurer Koyas,CLAN,TITLE,N,1,1,
+191,C068,223,Irkiskoya/Irukiskoya,Name of person,NAME,,N,2,1,
+192,C068,224,"Murpoykoya (Munkiskoya, Koyamurpoy)",Name of person/Name of country (i.e. Koyamurideep),NAME,PLACE,N,3,2,
+193,C069,225,Pari/Padi,Clan/Sept/Division,CLAN,ABST,N,2,3,
+194,C069,226,Pakapari,Name/Portion/Part,NAME,ABST,N,1,3,
+195,C069,227,Kispari,Name of clan (person),CLAN,NAME,N,1,1,
+196,C070,228,Iruparikal/Irparikola,Combined clans/groups,CLAN,,N,2,1,
+197,C070,229,Saga-pari,Phratry-clan,CLAN,,N,1,1,
+198,C071,245,Kothi/Koti,Grain house (store),PIC,,U,2,1,grid as grain store
+199,C071,246,Kothikola,Grain store owner (controller),TITLE,,N,1,1,
+200,C072,256,Taari,Cleaning device/Site,PIC,PLACE,U,1,2,
+201,C072,257,Wakkel,Gate,PIC,,U,1,1,
+202,C072,258,Ronmetai,Stairs of house yard,PIC,,Y,1,1,stepped boxes = stairs
+203,C073,290,Saibil/Kisbil,Name of clan,CLAN,,N,2,1,
+204,C073,291,Bilomairukolal/Bilom-airdandal,Name of person,NAME,,N,2,1,
+205,C073,292,Nalibilkarek,Worshipper of important (good) bow,TITLE,,N,1,1,
+206,C074,293,Potugal/Potukal/Pottu,Horizon Sun: Potugal dynasty,PIC,CLAN,U,3,2,curled hook as horizon sun
+207,C074,294,Irbil/Randor,"Name of person, Second row",NAME,ABST,N,2,2,
+208,C074,295,Kavirbil/Kerbil,Name of person,NAME,,N,2,1,
+209,C075,296,Adami (variant signs),"Shield, Protector, Guard",PIC,TITLE,U,1,3,crescent as shield
+210,C075,297,Adami (variant signs),"Shield, Protector, Guard",PIC,TITLE,U,1,3,crescent as shield
+211,C076,298,Sayor/Saipari,"Fifth row, Fifth phratry",NUM,CLAN,N,2,2,four arcs read as 'fifth'
+212,C076,299,Parai/Para/Or,Greater than/ Senior to,GRAM,TITLE,N,3,2,degree/comparative
+213,C077,311,Pana/ Pata /Panal (It is symbol of musical instrument),"Veena/Vina, Song-Music, Musical Instrument, Musician (as per context)",PIC,ABST;TITLE,U,3,4,hatched D as veena
+214,D001,D001,Botade (04 diacritics),"Flying fish, Dance",PIC,ABST,N,1,2,four strokes; no fish drawn
+215,D002,D002,Kaal,"Foot/Leg, Dynasty",PIC,CLAN,U,1,2,"single bent stroke; leg plausible, foot not clear"
+216,D003,D003,Irukaal,"Two foots/legs, Name",PIC,NAME,Y,1,2,inverted Y = two legs
+217,D004,D004,Mendol,"Body, Kaaya",PIC,,U,1,2,
+218,D005,D005,Pinda,Prey/Hunting,ABST,,N,1,2,prey/hunting on leaf-like shape
+219,D006,D006,Pinda,"Kula, Reproduction organ",CLAN,PIC,N,1,2,kula first; organ (2nd) not clearly drawn
+220,D007,D007,Kom,"Ivory, Kula, Dynasty",PIC,CLAN,U,1,3,tapering horn/tusk shape
+221,D008,D008,Kor,"Horn, Murra, Hen",PIC,CLAN;PIC,U,1,3,open V could be horns; Murra unclear
+222,D009,D009,Potu /Patugal/Potukal,"Horizon sun, Sun/Surya dynasty",PIC,CLAN,U,3,2,arc with knob as horizon sun
+223,D010,D010,Para/Parai/Or,"Arch shape moon, senior, bigger, greater",PIC,TITLE;GRAM,U,3,4,angle bracket as crescent moon
+224,D011,D011,Sukkom/Sukka,"Supreme pleasure, Star",ABST,PIC,N,2,2,
+225,D012,D012,Matyal/Vadi,"Cross, Wind, cyclone",PIC,ABST,Y,2,3,'cross' = the drawn X shape
+226,D013,D013,Mengapeer,"Sky rain, Settlement place",PIC,PLACE,U,1,2,hanging strokes could be rain
+227,D014,D014,Peer,"Chief, Abdomen / Peth",TITLE,PIC,N,1,2,
+228,D015,D015,Bilatum (space between two poles and bow,"Market, Site/Place",PLACE,,N,1,2,
+229,D016,D016,Maandi/Baada/Baadi,"Baada, Yard, Assembly",PLACE,ABST,U,3,3,rectangle as yard/enclosure
+230,D017,D017,Naar/Naru/Nor/Thana,"Village, Nine, Of, Site/Shrine",PLACE,NUM;GRAM,N,4,4,
+231,D018,D018,Gatta/Kodka,"Gotha, Baada (between 02 poles)",PLACE,,U,2,2,box on staff as enclosure between poles
+232,D019,D019,Maandiir (Mandi+two diacritics),Affiliated to Assembly,ABST,,N,1,1,
+233,D020,D020,Mandimoor (Maandi+3 markers),Assembly chief,TITLE,,N,1,1,
+234,D021,D021,Mandinaal (Maandi+4 markers),From Assembly,GRAM,,N,1,1,ablative-like
+235,D022,D022,Mandisai (Maandi+5 markers),Assembly/Jury member,TITLE,,N,1,2,
+236,D023,D023,Mandisaar (Maandi+6 markers),Assembly decision,ABST,,N,1,1,
+237,D024,D024,Mandiyer (Maandi+7 markers),Assembly refreshment,ABST,,N,1,1,
+238,D025,D025,Maandiyar (Maandi+8 markers),Assembly member,TITLE,,N,1,1,
+239,D026,D026,Maandinaar (Maandi+9 markers),Assembly place/site,PLACE,,N,1,2,
+240,D027,D027,Maandipadur (Maandi +10 markers),Assembly agenda/worklist,ABST,,N,1,2,
+241,D028,D028,Mandibilsar (Maandi +6 markers+bow),"Assembly convener, Bargain, Name",TITLE,ABST;NAME,N,1,3,
+242,D029,D029,Mandisaar (Maandi +6 markers),Assembly decision,ABST,,N,1,1,
+243,D030,D030,-Do-,-Do-,ABST,,N,1,1,ditto of D029
+244,D031,D031,Koti/Kothi (Baada divided into 12blocks),Storeroom,PIC,,U,2,1,grid as storeroom
+245,D032,D032,Koti/Kothi (Baada divided into 8 blocks),Storeroom,PIC,,U,2,1,grid as storeroom
+246,D033,D033,Mandiaar (Baada+4 blocks),"Mandiyar (name), settlement",NAME,PLACE,N,1,2,
+247,D034,D034,Moori/Mooriyal (Cone shape),"Bundle, Potali",PIC,,U,2,2,three peaks as bundle
+248,D035,D035,Ronmetai/Sidhi,"Ladder, Downward",PIC,ABST,Y,2,2,ladder-like bar
+249,D036,D036,Katiya,"Wooden fuel, Creature",PIC,ABST,U,1,2,
+250,D037,D037,Bilamb,Bow-arrow,PIC,,Y,1,1,bow with arrow
+251,D038,D038,Bil (with string),"Bow, Price, Place, Bil",PIC,ABST;PLACE,Y,1,3,strung bow
+252,D039,D039,Bil (without string),"Trade, Sale price",ABST,,N,1,2,
+253,D040,D040,Amb,"Arrow, Water",PIC,PIC,U,1,2,slanted stroke as arrow
+254,D041,D041,Aar/Or/Salla/Saar,"Javelin, power, authority",PIC,ABST,Y,4,3,upward arrow = javelin/spear
+255,D042,D042,Mars,"Thread, Blade of Axe",PIC,PIC,N,1,2,"axe-blade shape fits 2nd gloss, not 'thread'"
+256,D043,D043,Badga,"Pestle, Musal, Latth",PIC,,U,1,3,loop on stroke as pestle
+257,D044,D044,Danda/Kola,"Prestigious, Stick/Latth",ABST,PIC,N,2,2,stick (2nd) is what is drawn
+258,D045,D045,Adami,"Guardian, shield/guard",TITLE,PIC,N,1,2,shield (2nd) plausibly crescent
+259,D046,D046,Adami,"Protector, Shield",TITLE,PIC,N,1,2,shield (2nd) plausibly crescent
+260,D047,D047,Koy (a blade of scissors),To cut,ABST,,N,1,1,
+261,D048,D048,Khuti/ Kon,"Hanger/Peg, to deposit",PIC,ABST,U,2,2,
+262,D049,D049,Satar,"Sickle, owner, controller",PIC,TITLE,U,1,3,hook as sickle
+263,D050,D050,Kur/Oor,"Plough, to till/to plough",PIC,ABST,U,2,2,A-shape as plough
+264,D051,D051,Kur/ Kiri,"Plough, to write",PIC,ABST,U,2,2,A-shape as plough
+265,D052,D052,Nuru,"Mortar with pestle, Okhali, hundred (100)",PIC,NUM,Y,1,3,vessel with stroke = mortar + pestle
+266,D053,D053,Kova,"Earthen pot, Copper metal, a social group.",PIC,ABST;CLAN,Y,1,3,U-shaped pot
+267,D054,D054,Taari,"To clean, place, of (genitive case)",ABST,PLACE;GRAM,N,1,3,
+268,D055,D055,Aaya,"Cleaning pot/device, Mother",PIC,TITLE,U,1,2,
+269,D056,D056,Oor/Ur,"Place, Plough",PLACE,PIC,N,2,2,plough-like drawing fits 2nd gloss
+270,D057,D057,Oor/Ur,"Place, Plough",PLACE,PIC,N,2,2,plough-like drawing fits 2nd gloss
+271,D058,D058,Thunni/Gaal,Windmill with pole,PIC,,U,2,1,X on pole as windmill (anachronistic object)
+272,D059,D059,Thunni/Gaal,"Windmill, Minmatyal",PIC,NAME,U,2,2,
+273,D060,D060,Payar,"Fork with pole, protector, relationship",PIC,TITLE;ABST,Y,1,3,Y fork on pole
+274,D061,D061,Padu/Pal /Patara,"Ten (10), milk, place /pot of paddy store",NUM,PIC;PLACE,N,3,4,"jar shape, not ten marks"
+275,D062,D062,Menga,"Sky, High, Large, Bigger",PIC,GRAM,N,1,4,Pi shape as sky
+276,D063,D063,Aal/Aala (Baani),"Pot, Measuring utensil",PIC,,Y,2,2,U shape = pot
+277,D064,D064,Paratiyar,"Cotton quantity, cotton owner",PIC,TITLE,U,1,2,
+278,D065,D065,Nelaral/Neral (pot & grain),A lot of grains,PIC,,U,2,1,
+279,D066,D066,Nee/Velchiyal,"Oil lamp, Weaver",PIC,TITLE,U,2,2,
+280,D067,D067,Kopra,"Kon/Angle, clothing",PIC,PIC,Y,1,2,'angle' = the drawn shape
+281,D068,D068,Kola,"Measuring stick, Danda, Son",PIC,TITLE,U,1,3,single stroke as stick
+282,D069,D069,Kahati Kola,"Measuring stick, Stripe",PIC,,U,1,2,
+283,D070,D070,Tugga,"Lump of grain, Heap",PIC,,U,1,2,striped triangle as heap
+284,D071,D071,Mengatugga/Mengatuggal,High grain heap,PIC,,U,2,1,
+285,D072,D072,Tukka/Tugga,"Weight, Heap of grain",PIC,PIC,U,2,2,
+286,D073,D073,Tagadi,"Weighing balance, Justice",PIC,ABST,U,1,2,staff with loop each side as balance
+287,D074,D074,Tagadi,"Justice, Just, right",ABST,,N,1,3,
+288,D075,D075,Aara,"Half, Half of things",NUM,,N,1,2,half; plain rectangle
+289,D076,D076,Irubheera,Two-fourths of quantity,NUM,,N,1,1,
+290,D077,D077,Bheera,One fourth of quantity,NUM,,N,1,1,
+291,D078,D078,"Dhoda, Yer, Sarri","River, Water, Marg/Way",PIC,PIC;PLACE,Y,3,3,wavy stroke = river/water
+292,D079,D079,"Kot, Narkot","Town, Village, Settlement",PLACE,,N,2,3,
+293,D080,D080,Urkot,Small village/settlement,PLACE,,N,1,1,
+294,D081,D081,Saikot,"Five towns, proper, bigger city",PLACE,NUM,N,1,3,
+295,D082,D082,Naalkot,Urban/suburban settlement,PLACE,,N,1,1,
+296,D083,D083,Potukot,"Purvakot, Settlement Place",PLACE,,N,1,2,
+297,D084,D084,Kalwa/Kalwaay,"Canal, Downward",PIC,ABST,U,2,2,
+298,D085,D085,"Donga, Pottu","Boat, Sun",PIC,PIC,U,2,2,hexagon with inner oval as boat
+299,D086,D086,Thana/Thiya,"Place, Shrine, Shelter site",PLACE,,N,2,3,
+300,D087,D087,"Undi, Varu","One, Ancient, That",NUM,ABST;GRAM,Y,2,3,one stroke = one
+301,D088,D088,Naru / Naar,"Number nine (9), Village",NUM,PLACE,U,2,2,stroke count not legible in crop
+302,D089,D089,"Naar/Nar, Naru, Thana","Village, Nine (9), Place",PLACE,NUM,N,4,3,
+303,D090,D090,Pad/Padu,"Number ten (10), Milk",NUM,PIC,U,2,2,stroke count not legible in crop
+304,D091,D091,Pad/Padu,"Number ten (10), Milk",NUM,PIC,N,2,2,"jar shape, not ten marks"
+305,D092,D092,Paaring,"Saga/Gotra, Marks of Nail",CLAN,PIC,N,1,3,
+306,D093,D093,Saark,Plural Sign/Mark,GRAM,,N,1,1,
+307,D094,D094,Karek/Peerk (drop sign),"Follower, Worshipper",TITLE,,N,2,2,
+308,D095,D095,Lor,Person Plural,GRAM,,N,1,1,
+309,D096,D096,Iru (Two sign),This,GRAM,,N,1,1,two marks read as 'this'
+310,D097,D097,Moor,"Three diacritics, Ancient",NUM,ABST,Y,1,2,three marks
+311,D098,D098,Parati,Cotton/Kapas,PIC,,N,1,1,wavy stroke as cotton
+312,D099,D099,Paratyar/Paratiyar,"A lot of cotton, cotton owner",PIC,TITLE,N,2,2,
+313,D100,D100,Ambara/ Ambal,Shrine/Site of mother (Arrow+peepal leaf),PLACE,,N,2,1,arrow + leaf
+314,D101,D101,"Potukoya, Koypa (sun + scissors signs)","Potukoya community, King, Cloud",CLAN,TITLE;PIC,N,2,3,
+315,D102,D102,Seereng/Seerandi,"South (direction), Downward",PLACE,ABST,N,2,2,direction as place
+316,D103,D103,Seerkana,"Of the south, Southern",PLACE,GRAM,N,1,2,
+317,D104,D104,Irdandiyal,"Impotant person, powerful",TITLE,ABST,N,1,2,
+318,D105,D105,Parala (Aal+2-diacritics),Big measuring pot of grains,PIC,,Y,1,1,U pot drawn
+319,D106,D106,Murala (Aala+3- diacritics),Bigger measuring pot of grains,PIC,,Y,1,1,U pot drawn
+320,D107,D107,Aala (Aal+1- diacritics),Measuring pot of grains,PIC,,Y,1,1,U pot drawn
+321,D108,D108,Tala (Apex sign),"Great, Highest, Top",GRAM,ABST,N,1,3,degree
+322,D109,D109,Paaka,One fourth of things,NUM,,N,1,1,
+323,D110,D110,"Kana, Keera","Possessive case sign, Marking sign/Ensign",GRAM,PIC,N,2,2,
+324,D111,D111,Lor,Plural mark/diacritics,GRAM,,N,1,1,
+325,D112,D112,Kavi /Ke,"Sign of Ear, of",PIC,GRAM,U,2,2,comma-like stroke as ear
+C023,C023,none,Kolasur | Heerajoti | Manko Sungal | Narayansur | Turporay (There are five Bhumaka/Gayata (priests) of the Gonds’ saga/phratries).,Five Bhumkals (priests) of the phratries of the Gonds’ social system,TITLE,NAME,N,5,1,"pairing unstated; five priest names, one collective meaning"
+C032,C032,230;231;232,Mudi/Muri/Mudiyaal | Tuggamuri | Aali +Mudi = Aalimudi | Aalimuri/Aalimurial,Bundle/Bundle of grains | Bundle of grains | Chief/Controller of grain heap/ Name of place/person,PIC,TITLE;PLACE;NAME,U,4,4,3 signs vs 4 values; bundle of grains on triangle piles
+C041,C041,97;99;176,Ta/Na | Tor/Nor | Kana/Keera | Bilkunsee/Kunsee | Saar/Aar/Or (locative). (These five signs act as case).,Of | Of (possessive) | Ensign/Mark | From (ablative) | On/In/At (locative case),GRAM,PIC,N,11,5,five case markers; only 3 numbered; 'ensign' coded PIC

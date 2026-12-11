@@ -1,0 +1,12 @@
+# SHA-256 fingerprints, computed 2026-12-10 16:56 IST, before any reviewer was contacted. Publish this list (dated) before sending anything.
+952f00dacf0a5b689cca839f74863c5dc3cfa396cd075aea556336f681d4e5b1 *00_LETTER_HI.md
+50bf526cadba28a6214d0cde86cba982cae3489cbf249f9da601597e1e26ec17 *01_PROTOCOL.md
+2e6a32032d9778f2654599a46c12f83e16aaaa4123741919af37b4341b7cdfdc *02_WORD_SHEET.md
+d8c05ee5f74f43d1dc4fc1ab56611d01a854294c2031aff526ee343914e83d2d *03_FROZEN_KEY.pdf
+50767939efb84d01c28c1d73040cfd3805f69f28107a0588308772fd66fc75af *04_TEST_SEALS.pdf
+e5e34c0df625655cf8c2af5831c0010e4438a431026b38e92c2ae763eda78b1e *../stage2/test_seals.json
+6636b6901a10302865980776ae6f8d954ceb276afcfbea7a21cc16e2ad8c861c *../stage2/frozen_key_corpus.json
+# Added 2026-12-10 17:19 IST, before any reviewer was contacted (Part C substitution keys):
+39191a88f9c0e712b521a76eb5d5299be79764b11fddb204c18d985ac8af8a73 *05_SUBST_KEY_TELUGU.pdf
+c6647f3e47577c1df7a84b3b62acd3965d6df1044cab4e922f482bc7b64e75b4 *05_SUBST_KEY_TAMIL.pdf
+dbe727900d32f78ba61513050a6f91bc66ac86fc8e66c6dfefea80ccabe9b88a *../stage2/subst_key.csv

@@ -1,0 +1,35 @@
+{
+ "primary_type": {
+  "agree": 0.9054878048780488,
+  "kappa": 0.8835280641466209
+ },
+ "pic_link": {
+  "agree": 0.8963414634146342,
+  "kappa": 0.8083255989825031
+ },
+ "n": 328,
+ "pic_Y_both": 33,
+ "pic_Y_either": 44,
+ "pic_N_both": 189,
+ "nonpic_both": 136,
+ "A": {
+  "GRAM": 13,
+  "NUM": 25,
+  "NAME": 16,
+  "ABST": 31,
+  "TITLE": 67,
+  "PIC": 121,
+  "CLAN": 22,
+  "PLACE": 33
+ },
+ "B": {
+  "GRAM": 14,
+  "NUM": 25,
+  "NAME": 16,
+  "ABST": 59,
+  "TITLE": 67,
+  "PIC": 94,
+  "CLAN": 20,
+  "PLACE": 33
+ }
+}

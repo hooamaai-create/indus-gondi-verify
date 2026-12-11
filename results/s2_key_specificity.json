@@ -1,0 +1,325 @@
+{
+ "tree": {
+  "gondi": [
+   "maɾa"
+  ],
+  "shared_with": 14,
+  "of": 19,
+  "tamil": "maɾam",
+  "langs": [
+   "Badga",
+   "Betta_Kurumba",
+   "Kannada",
+   "Kodava",
+   "Kolami",
+   "Kota",
+   "Koya",
+   "Kurukh",
+   "Malayalam",
+   "Parji",
+   "Tamil",
+   "Toda",
+   "Tulu",
+   "Yeruva"
+  ]
+ },
+ "dog": {
+  "gondi": [
+   "nej"
+  ],
+  "shared_with": 14,
+  "of": 19,
+  "tamil": "na:ji",
+  "langs": [
+   "Badga",
+   "Betta_Kurumba",
+   "Kannada",
+   "Kodava",
+   "Kolami",
+   "Kota",
+   "Koya",
+   "Malayalam",
+   "Ollari_Gadba",
+   "Parji",
+   "Tamil",
+   "Toda",
+   "Tulu",
+   "Yeruva"
+  ]
+ },
+ "star": {
+  "gondi": [
+   "sukku"
+  ],
+  "shared_with": 5,
+  "of": 19,
+  "tamil": "mīṉ",
+  "langs": [
+   "Kolami",
+   "Koya",
+   "Kuwi",
+   "Parji",
+   "Telugu"
+  ]
+ },
+ "horn": {
+  "gondi": [
+   "koɾ"
+  ],
+  "shared_with": 1,
+  "of": 19,
+  "tamil": "kombə",
+  "langs": [
+   "Ollari_Gadba"
+  ]
+ },
+ "sun": {
+  "gondi": [
+   "poɾə"
+  ],
+  "shared_with": 5,
+  "of": 19,
+  "tamil": "su:ɾjan",
+  "langs": [
+   "Betta_Kurumba",
+   "Kolami",
+   "Kota",
+   "Koya",
+   "Telugu"
+  ]
+ },
+ "foot": {
+  "gondi": [
+   "ka:l"
+  ],
+  "shared_with": 5,
+  "of": 19,
+  "tamil": "aɖi",
+  "langs": [
+   "Betta_Kurumba",
+   "Tamil",
+   "Toda",
+   "Tulu",
+   "Yeruva"
+  ]
+ },
+ "fish": {
+  "gondi": [
+   "mi:n"
+  ],
+  "shared_with": 12,
+  "of": 19,
+  "tamil": "mi:nə",
+  "langs": [
+   "Badga",
+   "Betta_Kurumba",
+   "Kannada",
+   "Kodava",
+   "Kota",
+   "Malayalam",
+   "Malto",
+   "Ollari_Gadba",
+   "Tamil",
+   "Toda",
+   "Tulu",
+   "Yeruva"
+  ]
+ },
+ "two": {
+  "gondi": [
+   "ɾeɳɖu"
+  ],
+  "shared_with": 17,
+  "of": 19,
+  "tamil": "ɾenɖə",
+  "langs": [
+   "Badga",
+   "Betta_Kurumba",
+   "Brahui",
+   "Kannada",
+   "Kodava",
+   "Kota",
+   "Koya",
+   "Kurukh",
+   "Kuwi",
+   "Malayalam",
+   "Ollari_Gadba",
+   "Parji",
+   "Tamil",
+   "Telugu",
+   "Toda",
+   "Tulu",
+   "Yeruva"
+  ]
+ },
+ "one": {
+  "gondi": [
+   "ondi"
+  ],
+  "shared_with": 18,
+  "of": 19,
+  "tamil": "onnə",
+  "langs": [
+   "Badga",
+   "Betta_Kurumba",
+   "Brahui",
+   "Kannada",
+   "Kodava",
+   "Kolami",
+   "Kota",
+   "Koya",
+   "Kurukh",
+   "Kuwi",
+   "Malayalam",
+   "Malto",
+   "Ollari_Gadba",
+   "Parji",
+   "Tamil",
+   "Telugu",
+   "Tulu",
+   "Yeruva"
+  ]
+ },
+ "man": {
+  "gondi": [
+   "mankal"
+  ],
+  "shared_with": 0,
+  "of": 19,
+  "tamil": "a:ɳə",
+  "langs": []
+ },
+ "person": {
+  "gondi": [
+   "lokuɾ"
+  ],
+  "shared_with": 0,
+  "of": 19,
+  "tamil": "maṉitaṉ",
+  "langs": []
+ },
+ "moon": {
+  "gondi": [
+   "dʒango"
+  ],
+  "shared_with": 0,
+  "of": 19,
+  "tamil": "cantiraṉ",
+  "langs": []
+ },
+ "water": {
+  "gondi": [
+   "jeɾ"
+  ],
+  "shared_with": 0,
+  "of": 19,
+  "tamil": "taɳɳi",
+  "langs": []
+ },
+ "stone": {
+  "gondi": [
+   "baɳɖa"
+  ],
+  "shared_with": 0,
+  "of": 19,
+  "tamil": "kallə",
+  "langs": []
+ },
+ "name": {
+  "gondi": [
+   "poɾol"
+  ],
+  "shared_with": 16,
+  "of": 19,
+  "tamil": "pe:ɾə",
+  "langs": [
+   "Badga",
+   "Betta_Kurumba",
+   "Brahui",
+   "Kannada",
+   "Kodava",
+   "Kolami",
+   "Kota",
+   "Koya",
+   "Kuwi",
+   "Malayalam",
+   "Parji",
+   "Tamil",
+   "Telugu",
+   "Toda",
+   "Tulu",
+   "Yeruva"
+  ]
+ },
+ "eye": {
+  "gondi": [
+   "kəɖə"
+  ],
+  "shared_with": 0,
+  "of": 19,
+  "tamil": "kaɳɳə",
+  "langs": []
+ },
+ "hand": {
+  "gondi": [
+   "kaj"
+  ],
+  "shared_with": 17,
+  "of": 19,
+  "tamil": "kaj",
+  "langs": [
+   "Badga",
+   "Betta_Kurumba",
+   "Kannada",
+   "Kodava",
+   "Kolami",
+   "Kota",
+   "Koya",
+   "Kurukh",
+   "Kuwi",
+   "Malayalam",
+   "Ollari_Gadba",
+   "Parji",
+   "Tamil",
+   "Telugu",
+   "Toda",
+   "Tulu",
+   "Yeruva"
+  ]
+ },
+ "mouth": {
+  "gondi": [
+   "toɖɖi"
+  ],
+  "shared_with": 1,
+  "of": 19,
+  "tamil": "ʋa:ji",
+  "langs": [
+   "Malto"
+  ]
+ },
+ "hair": {
+  "gondi": [
+   "kel"
+  ],
+  "shared_with": 1,
+  "of": 19,
+  "tamil": "muɖi",
+  "langs": [
+   "Koya"
+  ]
+ },
+ "bird": {
+  "gondi": [
+   "piʈʈə"
+  ],
+  "shared_with": 3,
+  "of": 19,
+  "tamil": "paɾaʋai",
+  "langs": [
+   "Kolami",
+   "Koya",
+   "Telugu"
+  ]
+ }
+}
