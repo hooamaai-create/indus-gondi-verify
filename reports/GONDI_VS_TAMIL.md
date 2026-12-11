@@ -27,7 +27,7 @@ Both treat the fish as **a base sign plus modifier marks**. Mahadevan showed (19
 
 **Where each side is stronger.**
 - **Parpola** gives every value a stated reason that an outsider can check. "Black star" is even attested as a phrase in Old Tamil.
-- **Kangali** gives values that cannot be checked from the drawing. On the other hand, his base word *poy* "headman" is real Koya, and the idea that seals carry titles is plausible.
+- **Kangali** gives values whose link to the drawing is not explained in the paper; native speakers may be able to explain it. On the other hand, his base word *poy* "headman" is real Koya, and the idea that seals carry titles is plausible.
 - **Neither** reading of the fish signs has been confirmed by an independent test.
 
 ## 3. A test the corpus decides: which numbers stand in front of a fish?
@@ -49,7 +49,7 @@ I counted every true number sign (3 strokes and up) read directly before a fish 
 **What this shows:**
 - The "six + fish" pair is strongly preferred. Five + fish **never** occurs, and seven + fish occurs only once (Parpola's seal H-9).
 - **This fits Parpola's description exactly.** Fairness note: Parpola wrote his description *from* this data, so the fit is not an independent prediction. What the data does support is that "six fish" is a special fixed unit, which is what an asterism name would be.
-- **It sits badly with the "phratry chief" reading.** If a number + fish meant "chief of the N-th phratry", the five-phratry chief (Kangali's own "Sai Saga Muthawapoy") should appear about as often as the others; it never does. Six would also need a reason to be singled out. This is a problem for the *phratry* interpretation, not for Gondi as a language.
+- **An open question for the "phratry chief" reading.** If a number + fish meant "chief of the N-th phratry", the five-phratry chief (Kangali's own "Sai Saga Muthawapoy") should appear about as often as the others; it never does. Six would also need a reason to be singled out. This is a problem for the *phratry* interpretation, not for Gondi as a language.
 - **Size:** 43 cases in all, so this is strong for six and moderate for five.
 
 ## 4. The jar and the man: where the two schools converge
@@ -137,7 +137,7 @@ What changes in this report:
    - Parpola: the fish is a star.
    - Mahadevan after 2011: the fish is a graded title, with numbers as ordinals ("of the Sixth group").
    - Mahadevan's later reading has the **same shape as Kangali's**: a title, ranks shown by marks, number = group. The difference is the word (*min-* "shining one" vs *poy* "headman"). On structure, Kangali is closer to late Mahadevan than to Parpola.
-2. **The number-before-fish test (§3) now cuts against every "N-th group" reading**: Kangali's phratries and Mahadevan's 2011 ordinals alike.
+2. **The number-before-fish test (§3) raises the same open question for every "N-th group" reading**: Kangali's phratries and Mahadevan's 2011 ordinals alike.
    - Six is strongly preferred, and five never occurs, which a plain counting series would not do.
    - It fits a fixed name for "six fish", such as the Pleiades. That is the one reading Parpola and the Soviet team share.
    - The same caveat applies: their reading was drawn from this data.

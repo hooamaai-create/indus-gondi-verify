@@ -15,7 +15,7 @@ The starting point is the published key of the late **Motiravan (M. C.) Kangali*
 4. **One question the seals themselves can answer.** Which numbers stand right before a fish sign?
    - Six occurs far more often than chance (11 against 1.9 expected).
    - Five never occurs (4.2 expected).
-   - This fits a fixed name such as "six stars = the Pleiades". It fits less well any reading of the form "chief or member of the N-th group" (Kangali's phratries, Mahadevan's 2011 ordinals).
+   - One natural explanation is a fixed name such as "six stars = the Pleiades". We would welcome explanations from the Gondi reading (the seven phratries) and from Mahadevan's 2011 reading (ordinal groups); both schools may know of reasons we have missed.
 5. **Words.** Many of the key's words are real Gondi/Koya (*poy* "headman", *Aand* "is", numerals). Others were not found in the dictionaries we checked (*Aala*, *Aandi*, *Muthawapoy*). They may live only in speech, which only native speakers can confirm.
 6. **Nobody has proven any reading yet.** That includes Gondi, Tamil, Sanskrit and every other proposal. A reading counts as proven when it works on seals its reader has never seen.
 
